@@ -1,0 +1,1 @@
+# adebiet-10synyp-2toqsan
