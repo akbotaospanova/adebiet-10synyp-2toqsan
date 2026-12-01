@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Қазақ әдебиеті · 10-сынып · 2-тоқсан</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a warm, confident study companion for 10th graders — clear, never childish.
+   IDEA: a geologist's field notebook (кен барлаушының жол дәптері): layered rock strata, map pins, specimen labels.
+   PICTURE: layered Ulytau ridges with a mine headframe and the asteroid 2402 «Сәтбаев» above them.
+   COLOUR and TYPE: steppe-sky teal leads, copper-ore accent, sand support; Unbounded titles + Noto Sans body.
+   LAYOUT: sticky top bar, lesson rail, one calm reading column with interactive task cards. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf7,#11181b);--panel:light-dark(#ffffff,#182227);--ink:light-dark(#1b1f21,#e9eef0);--mute:light-dark(#5b6669,#9fb0b5);
+--line:light-dark(#e3e0d8,#2a383e);--sky:light-dark(#0b6b86,#43b4d3);--sky2:light-dark(#e3f2f6,#16323b);
+--cu:light-dark(#b85a26,#ee9a62);--cu2:light-dark(#fbeee5,#3a271c);--sand:light-dark(#efe6d4,#262420);--ok:light-dark(#1d7a46,#5fd08f);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Noto Sans",sans-serif;line-height:1.12;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(28px,4.4vw,46px)}h2{font-size:clamp(22px,2.6vw,30px)}h3{font-size:18px;font-weight:500}
+p{margin:0 0 .9em}a{color:var(--sky)}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+.btn{min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--sky);background:var(--sky);color:#fff;font-weight:600}
+.btn.ghost{background:transparent;color:var(--sky)}
+.btn.cu{background:var(--cu);border-color:var(--cu)}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+/* login */
+#login{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+#login .art{background:#0b4f63;position:relative;overflow:hidden}
+#login .art svg{position:absolute;inset:0;width:100%;height:100%}
+#login .box{display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,6vw,72px);max-width:560px}
+.brand{font-family:Unbounded,sans-serif;font-weight:700;font-size:22px;margin-bottom:28px}.brand i{font-style:normal;color:var(--cu)}
+.field{display:block;margin:0 0 14px}.field span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+.field input{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.chk{display:flex;gap:10px;align-items:center;margin:4px 0 18px;min-height:44px}.chk input{width:20px;height:20px}
+.err{color:var(--bad);min-height:1.5em;font-size:15px}
+.help{margin-top:22px;font-size:15px;color:var(--mute)}.help b{color:var(--ink);white-space:nowrap}
+@media(max-width:820px){#login{grid-template-columns:1fr}#login .art{min-height:230px}}
+/* app */
+#app{display:none}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1280px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px max(3vw,14px);flex-wrap:wrap}
+.top .brand{margin:0;font-size:18px}.top .sub{color:var(--mute);font-size:14px;flex:1}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--ink);padding:8px 12px;border-radius:8px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+.top nav a.on,.top nav a:hover{background:var(--sky2);color:var(--sky)}
+.wrap{max-width:1280px;margin:auto;display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;padding:24px max(3vw,14px) 80px}
+.rail{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;padding-right:4px}
+.rail a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;text-decoration:none;color:var(--ink);padding:8px;border-radius:10px;margin-bottom:4px}
+.rail a:hover,.rail a.on{background:var(--panel);box-shadow:0 0 0 1px var(--line)}
+.rail .n{font-family:Unbounded;font-size:12px;text-align:center;background:var(--sand);border-radius:8px;padding:8px 2px;white-space:nowrap}
+.rail a.done .n{background:var(--ok);color:#fff}
+.rail .t{font-size:14.5px;line-height:1.3}.rail small{display:block;color:var(--mute);font-size:13px}
+.prog{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 16px}.prog i{display:block;height:100%;background:var(--ok);width:0}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.rail{position:static;max-height:none;display:flex;overflow-x:auto;gap:6px}.rail a{flex:none;width:230px}.rail .ph{display:none}}
+main{max-width:860px}
+.hero{position:relative;border-radius:18px;overflow:hidden;background:#0b4f63;color:#fff;min-height:330px;display:flex;align-items:flex-end;margin-bottom:28px}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .cap{position:relative;padding:28px;max-width:640px;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero .cap p{font-size:17px;opacity:.95}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.6vw,26px);margin:0 0 18px}
+.card>h3{display:flex;gap:10px;align-items:center}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:20px;background:var(--sky2);color:var(--sky);font-weight:600;white-space:nowrap}
+.tag.cu{background:var(--cu2);color:var(--cu)}
+.goals{list-style:none;padding:0;margin:0}.goals li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px dashed var(--line)}
+.goals b{font-family:Unbounded;font-size:13px;color:var(--cu);padding-top:2px}
+blockquote{margin:0 0 18px;padding:18px 22px;border-left:4px solid var(--cu);background:var(--cu2);border-radius:0 12px 12px 0;font-style:italic}
+blockquote footer{font-style:normal;font-weight:600;margin-top:6px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.lcard{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.lcard:hover{border-color:var(--sky)}.lcard .n{font-family:Unbounded;color:var(--cu);font-size:13px}.lcard h3{margin:.3em 0}.lcard p{color:var(--mute);font-size:14.5px;margin:0}
+.lcard.done{box-shadow:inset 0 -4px 0 var(--ok)}
+.tl{list-style:none;padding:0;margin:0;position:relative}
+.tl li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:8px 0}
+.tl b{font-family:Unbounded;font-size:14px;color:var(--sky);white-space:nowrap}
+.flip{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.fc{perspective:900px;min-height:150px;border:0;background:none;padding:0;text-align:left}
+.fc .in{position:relative;width:100%;height:100%;min-height:150px;transition:transform .5s;transform-style:preserve-3d}
+.fc.on .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:12px;padding:14px;display:flex;align-items:center;justify-content:center;text-align:center}
+.fc .f{background:var(--sky);color:#fff;font-weight:700;font-size:17px}
+.fc .b{background:var(--sand);transform:rotateY(180deg);font-size:14.5px;line-height:1.4;overflow:auto}
+@media(prefers-reduced-motion:reduce){.fc .in{transition:none}}
+details{border-top:1px solid var(--line);padding:10px 0}details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600;min-height:32px;list-style-position:outside}
+details .hint{margin-top:8px;padding:10px 14px;background:var(--sky2);border-radius:10px;font-size:15px}
+.q{padding:14px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}
+.q p{font-weight:600}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;min-height:44px}
+.opt input{margin-top:5px;width:18px;height:18px;flex:none}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.res{margin-top:12px;font-weight:700;min-height:1.4em}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-top:1px dashed var(--line)}
+.row select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:6px 10px}
+.row.ok select{border-color:var(--ok)}.row.no select{border-color:var(--bad)}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+.ord{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ord li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.ord li.ok{border-color:var(--ok)}.ord li.no{border-color:var(--bad)}
+.ord .mv{display:flex;gap:4px}.ord .mv button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--panel)}
+textarea{width:100%;min-height:170px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);resize:vertical;line-height:1.5}
+.scaf{margin:0 0 12px;padding-left:20px}.scaf li{margin-bottom:4px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.acts small{color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--sand);font-weight:600}
+td input{width:100%;border:0;background:transparent;min-height:36px;padding:4px}
+.scroll{overflow-x:auto}
+.fig{position:relative;width:100%;aspect-ratio:1.9/1;background:var(--sky2);border-radius:12px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{cursor:pointer}
+.mapinfo{margin-top:12px;padding:14px;border-radius:12px;background:var(--sand);min-height:84px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:10px;color:var(--mute)}.legend span{display:inline-flex;gap:6px;align-items:center}.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:26px}
+.donebar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.foot{color:var(--mute);font-size:14px;text-align:center;padding:30px 16px;border-top:1px solid var(--line)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#062f3d"/><stop offset=".55" stop-color="#0b6b86"/><stop offset="1" stop-color="#e2a46b"/></linearGradient>
+    <linearGradient id="gr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6f73"/><stop offset="1" stop-color="#22474b"/></linearGradient>
+    <linearGradient id="gr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a3a"/><stop offset="1" stop-color="#5a3622"/></linearGradient>
+    <linearGradient id="gr3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9864f"/><stop offset="1" stop-color="#8f5430"/></linearGradient>
+    <radialGradient id="gast" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#f3d2b0"/><stop offset=".6" stop-color="#b9784a"/><stop offset="1" stop-color="#5b3520"/></radialGradient>
+    <symbol id="scene" viewBox="0 0 800 420" preserveAspectRatio="xMidYMid slice">
+      <rect width="800" height="420" fill="url(#gsky)"/>
+      <g fill="#fff" opacity=".8"><circle cx="90" cy="60" r="1.4"/><circle cx="210" cy="30" r="1"/><circle cx="330" cy="80" r="1.2"/><circle cx="470" cy="40" r="1"/><circle cx="700" cy="70" r="1.5"/><circle cx="760" cy="25" r="1"/><circle cx="150" cy="120" r="1"/><circle cx="560" cy="110" r="1.2"/></g>
+      <path d="M520 128 Q600 96 690 70" stroke="#f3d2b0" stroke-width="2" fill="none" opacity=".45" stroke-dasharray="2 6"/>
+      <circle cx="700" cy="66" r="22" fill="url(#gast)"/>
+      <circle cx="693" cy="60" r="4" fill="#5b3520" opacity=".35"/><circle cx="708" cy="74" r="3" fill="#5b3520" opacity=".3"/>
+      <text x="700" y="112" fill="#f3d2b0" font-size="13" font-family="Unbounded" text-anchor="middle">2402 «Сәтбаев»</text>
+      <path d="M0 270 L90 210 L160 240 L250 180 L330 230 L420 170 L520 225 L610 190 L700 235 L800 205 L800 420 L0 420Z" fill="url(#gr1)"/>
+      <path d="M0 270 L90 210 L160 240 L250 180 L330 230 L420 170 L520 225 L610 190 L700 235 L800 205" fill="none" stroke="#9cd3d9" stroke-width="1.5" opacity=".5"/>
+      <path d="M0 320 L120 280 L230 305 L360 262 L480 300 L600 275 L800 310 L800 420 L0 420Z" fill="url(#gr2)"/>
+      <path d="M0 365 L160 340 L320 358 L520 335 L800 360 L800 420 L0 420Z" fill="url(#gr3)"/>
+      <g stroke="#e9d7c4" stroke-width="3" fill="none" opacity=".9"><path d="M590 300 L615 210 L640 300"/><path d="M598 270 L632 270 M604 245 L626 245"/><circle cx="615" cy="214" r="9"/></g>
+      <rect x="575" y="298" width="80" height="16" fill="#3d2416"/>
+      <g opacity=".35" stroke="#f3d2b0"><path d="M0 392 H800" stroke-dasharray="14 10"/><path d="M0 408 H800" stroke-dasharray="4 12"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<section id="login" aria-label="Кіру">
+  <div class="art"><svg role="img" aria-label="Ұлытау жотасы, кен мұнарасы және Сәтбаев ғаламшары"><use href="#scene"/></svg></div>
+  <form class="box" id="lf" autocomplete="on">
+    <div class="brand">Bilim<i>Hub</i></div>
+    <h1>Қазақ әдебиеті · 10-сынып · 2-тоқсан</h1>
+    <p>Сайтқа кіру үшін сізге берілген логин мен құпиясөзді енгізіңіз.</p>
+    <label class="field"><span>Логин</span><input id="lu" name="username" autocomplete="username" required></label>
+    <label class="field"><span>Құпиясөз</span><input id="lp" name="password" type="password" autocomplete="current-password" required></label>
+    <label class="chk"><input type="checkbox" id="lr" checked> Осы құрылғыда есте сақтау</label>
+    <div class="err" id="le" role="alert"></div>
+    <button class="btn" type="submit">Кіру</button>
+    <p class="help">Логин алу үшін: WhatsApp <b>8 778 040 05 16</b></p>
+  </form>
+</section>
+
+<div id="app">
+  <header class="top"><div class="in">
+    <div class="brand">Bilim<i>Hub</i></div>
+    <div class="sub">Қазақ әдебиеті · 10-сынып · 2-тоқсан · «Қазақтың Қанышы»</div>
+    <nav id="topnav">
+      <a href="#home">Басты бет</a><a href="#glossary">Сөздік</a><a href="#trainer">Тест-тренажер</a><a href="#teacher">Мұғалімге</a>
+      <a href="#" id="logout">Шығу</a>
+    </nav>
+  </div></header>
+  <div class="wrap">
+    <aside class="rail" id="rail" aria-label="Сабақтар"></aside>
+    <main id="main"></main>
+  </div>
+  <div class="foot">© Bilim Hub орталығы · Қазақ әдебиеті, 10-сынып (ЖМБ) · М.Сәрсеке «Қаныш Сәтбаев» роман-эссесі · Логин алу үшін: WhatsApp 8 778 040 05 16</div>
+</div>
+
+<script>
+{
+const AUTH=["27974390062b09409c30312be6fee77351c409a1ee4bcfb6fd21584ec72dd12a", "b880ad723c90149642606d326782f7cd995713c40ba4113d1a58d258fb1408b1", "f2d5dc81d75604d78d1a5dfc3ae5797f17de051e9445e55dc89007f25b435b70", "9c92711fcec398b01eddcbd4786acf7564927d8de651e4b7889b7c7698e0a0a1", "da74ae6a9073ce1dab3ac22bb5d329c2b3c1c78c4cf0089f1cdd9ba9ff5a508b", "f04935d9b3ca8b9f550eb5d4e9fee0638440333940d84316b5702c9b33796401", "7b6382da572273dc00661c109d506bde90517a518312a65b377032b21171b522", "ee1a3cc1ee4eadee10d6dab39b27c732ba2b952030b47c7681a4a46940ef9be0", "7b909cdbe0766bbf0b5586e2e36118c9b1fae43229c2f5049c7995ed52166085", "edb1b69d8d007ab7b4b04bfd94dd3c7fd8611aba1e724f94342fb71f5c4ed8f9", "e41a845485d17d6492b083e0054accd6b2b58f60136e2b6a70025d6c6e9e1ea6", "6f124f1b3ca86759fcb56e185429b5597bc3557e96446fb0d51d3a459e1cbabd", "eae4dd241114f0a8b466d2266fa6eb524fc5bc00bdb12cd6d66fc76b5137e11e", "e510d36286cdc94f6a873d2acf96b3f36d86d48738b10d8383b3795eeb89ea4f", "79f95e36ac51eb7232154aaced07b4f7c413eb588cba43e177af31ac803534dd", "ae2b50b03df80d22ab581e62d3ab2aae24e448ff65651994c61bb5e14ddf0355", "e6704e9da45c3d9764860f23b20711ca566fbe3fe398ceaf1abc00a72897acf9", "1923b7234de2726064b147ebd523ca8476e6a7d42a2bc02b38a826f0390d8786", "3afb82140b1977cd5308b351c85abb1752f49daa22ddd461b6b33019336f3f17", "a3ea8cc88f0557c4288b2a57e57a3184afaf8d35ac543decc573a85d9b73230f", "a067c5f8bc4068c43d2980f80198bae2f79e946394b9cdb907fd82986cd833f1", "19d6342aaddd6abae4bffd31a4da6aa8edb6d190b896852be28d7535d8209bc7", "78a22dcaaf43b88a4fed54358815594ab2bc41c9ea1203cd79a3db86acfbc0bd", "564fb2cb19ac1434ffc3d25d92f1604008b691fe7ddaa66f58a0498922cee502", "2691018c1f4001a85dd3214e9f8e9b6c303fbf55a6f9ce61ce00e8ab1ef4e92d", "e013671a1f67823d09fdd56e2c9fea451982357b56bfa2e6e2b226773a7ff3f3", "b1832353098056e93d81265f8a26f432a3a37c1846eb7f29564d5395a0be2ccd", "470abe2a3d37ab831a61dec944fb379749bf1a44e96d1b7a6c8a8931252bf932", "b16af5de65c9e0289aad45efd10c65c392397bd3422254d36a325f9694ff60f6", "3fc70536dc0cbb8e759062e2400dead13d74edf8e9010e534a662efb200c23a1", "079c8e956cf4c5a37c86b62c8db9c6c58c161f662ddaeeec06d9dd54fc64a363", "e687a8758d1e1e847fefc6560bc4036bf67ca0c45983b5ba6849d7dad10e53e6", "229b7257e00ad74cea7821fe4aae4cd7c406e2510bbd24cd716554dc419b4217", "7cf5f0a68ebde350baf57db31e871455360fee781a190fcdeb29b47b19ec5d4f", "0480c957d1e6705ebb0e23a271d2976eee49863184348e7d4be8cb3923cb768f", "9e17c544ed2c4510796427c3953020ed25629ca9df3a91d7853b615f8cc7e3de", "e99e3e1c00acec5d42ce0a72766cd2a9fa31a6292b21b5c19cd9895769cf41aa", "0bf263bfdd20d45244444baf096a4f0246647d8a892d349003011974216e33fb", "709ea09afa54f2292bb9a0a07c5e28692732911cf20eccc100b84fb37c0edf2a", "fd2d6c42db07a96585805d61b4c629c47c8501357549363dd90a1a7f47995477", "57e1ccf7fa86283689e482c42af98c01680a7fc6d0201807a02d86ae3fc5aeda", "69e231f58cfbfe201cd24233368561d7eaef33d93ce4a5274510c2b4710c5af3", "5bbff87c4a0302ef80bdb60649713688c1dca334fcbd4aba75e2845404fbc681", "082c63d2d5c737a944bc31207db5f3157114d3042c30d1a6a9bf95699c9521fc", "7b639e059fbaa834fb1412f495776b43c7d68eeb15f13510bc36d4582ea9e9e3", "b3068486af687c9843e8a501981ab27d80c63d5d2dd68c5d11db3359425c257a", "638ebb82bf932dd444840c732a694ab75702435da94c26611366eccdec1a53f5", "57bc6730804d43565b7e0ef2f5d596b5af4cd84a2ee602fed6a63c1b2a82fa87", "02e3256a35936d0923885baa5717e02348764d2e3c6241ed8e4cee620ac66a2b", "a6c5a9be9ea2bec122e948025e417e1beab1d0f3588d7125a340a42e4afec232", "ed6b5f2d033a5aa15d659cba3306c16eb875bfb3bb548e6117ad0e5fa24bfffd", "010a0f2bb2526447aebbac35568255cb8bf32a8839969222b4633efbb3d0a1b6", "9624900ec5cda2e85247119d4f4ae473cf7aaf23f84cff179b90c0fd4088bac3", "495668b5919271e5f12a49d0f03ec303da09ff0c911c2af408ab867b47864781", "b9f97759fec596b08168559927be756f739e34028bfbbb0206d93489309157da", "0337943252981f8658959391b26b945f387b78e1873050186e9c9b4bd00c6b5f", "532d3e6120402b663628b5e48719d53aaff392e6db29f11e855b84ce0930e340", "db75e3cd5e0fd6bd6c9ab434ed7a15c215879e6ebc31363f5202b66f2dd6745b", "9747c4b4cd04743c306c4563c01f1cb2d22d0798bc558b532a4a9d82d40cb22d", "2b3684aa425df181b90f97e8ba66bbc8f4fa8cde858f81b0ea86ae76ff95ec1d", "3b79d2b390b1dfdd1dd6548eeaf83927fab6fd9ae38c1bfa7f769a0e84d72d7e", "8e2a1be51319662fcd4f0b7c82df9a32d692eb210b7e5ef35561a15e20d4c675", "cc40c9c7a438cb5326c22447279e85e6a4fb116ec90cdb63c6be10b6fb3c4295", "214436ce0ab42892cbcce92747617cdb23a10942c67163c907150cb42b4ff443", "e9c6834c0ee09c4add8c18af2969a9d6cb5ac1dd1c9740df26492c7b91d5c081", "32526e8ae405c77399b79779a7cfe3f4bb42e9e23a7d42fbfdc42781e5d4a063", "6e60197aa04f6d77174482e9b96f82819f9bb193b3b6cb09442af1de8e739de3", "36b012498ba28865b3da4e7ce1c19e18334ecbd345a764e0b83f321f55f97329", "63be598ca4b1c1c36c66ef5bed4885d70ea8188201b0c68071bd293661cd727d", "84ed5e42c587691e5a93166d1650ddd05c5d591fbcd8621942197427047e4c49", "c3fff40b59a010bd2cf3dccedf3fefef558448f9660f2f3781dd9927e5f1629a", "32ecfaeea11dfdb11ae4baf0007c406a7c632fce7db8a11cd7fdeb0fb83bb8ef", "98a61ebb042518478a04c75d0fb3f6399c164ec77eb7bb161d69ce527c3a08cb", "53a309173e172c6bd74e20ebcc5fba59a848f86537f897ffcd7ad12bff6ef3bf", "492634d237ae13127b80621da7c45760f0acbb7ae4de626e3f102e8459dcde9c", "f5a8dd27c303259096ecedad32a8e4cbdb3871ab92237eb80a6939d8680b1c5b", "f8edba393dc943a5d5244d2aaf6d9a6d4aba671879621c660136b2a92482dfaf", "12973732b231b889b033f9cab72536697461240250bbaf1ee7e715f33e2403fe", "5d277a04e3e64709d33fb90b6ec41568e787416e2d18736b5072c9b9660e2ca3", "092298c7eab7445dfc7dff6d738c8bac79cafeed4a37097418e4fc4f62f687ff", "f2ff702cf4b26a3ef521505608e699e61b64fc8835cf25731d7ad6e9776815c1", "c7b66d93dfc50ed97494f5ba37c1898bbf80817a5fccbfcd3938803772105004", "821017cda587bee2a95f5351764e1b270701851dabe18b5751dff15b156285a8", "6ccb81b16a7396749bab2858aea963f596ac4b54a0c1b0692595593e9a4a66ba", "6d53864a72f62fecbb34a012877a937012b8e01b7fa74437588945b01108693a", "385325d111d64ca722b974133fedda4b76dda386e9481e3197af631b8b032cd7", "f017aa30b8348f48426d763d0a1e9026e805d59f85fb20da562a1ab848eb8c59", "259df75e9dd2ac49e39a6965ac9a44e05b7bb9630543d2bdc94aecb2aef68070", "244b03bcdca63b3995ef083331519728e6501c33e7981ae4d4c7a03aefaee6a3", "0783a6af3ed1ec3b66885d5010d3f2640d9d2de9e3beea1979571a301e361d7e", "763412d3df9ced3effd4ed0b6097217f02b3d742e5ec1c9ca62b2b29f6efd77a", "74173e771eaf325ddafb21ac0cc07fe8f9cce3e924840bb4b324919832c653cd", "d2281738648f40795d18eaba2d5c05eec2b1580f03d92f95d54faa62cf40ada1", "d25a69b88340e3fdf1c8578d9f4a7749408c12456ad73b927cec3223dba745aa", "546e9696ff5866bcf8fa172cd061a40200e1e62b58a8eb77e5c7ed2ed49a142b", "30062d91cbf6d83456f7409be7045a85bd4230f6cea3c18071945fcc13b26e08", "bae0f64c4210e136781fa63fbdfbe0fe39e81a053a01790a4c1383c59656080d", "95d5dbf9f77d0ae4ae7258e5b90df179bca6c6cee9e8a64824e08b894070fdf7", "ce0da8fe3f6b83b42a7455045e51ab5a38a8e770897ec5dab55a8f47b225802b", "be1cc219d7639d5788980aa8d7b4b8dcb7b724e375638c0ad384942c84fee52c"];
+const SALT="bh10-2t:";
+const KEY="bh10q2_auth", DKEY="bh10q2_done", NKEY="bh10q2_note_";
+const st={get(k){try{return localStorage.getItem(k)}catch(e){try{return sessionStorage.getItem(k)}catch(_){return null}}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k);sessionStorage.removeItem(k)}catch(e){}},sset(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+
+/* ======= ОҚУ МАҚСАТТАРЫ ======= */
+const G={
+"10.1.1.1":"әдеби шығармаға сюжеттік-композициялық талдау жасау арқылы идеялық мазмұнын түсіну",
+"10.1.2.1":"әдеби шығарманың жанрлық табиғатын тану",
+"10.1.3.1":"көркем шығармадағы кейіпкерлер жүйесін жинақтау мен даралау",
+"10.1.4.1":"көркем шығармалардан алған үзінділерді шығармашылық жұмыстарда қолдану",
+"10.1.5.1":"ұлттық құндылықтардың маңыздылығын контекстермен үндестіру",
+"10.2.1.1":"әдеби шығарманың композициялық ерекшеліктерін талдау",
+"10.2.2.1":"автор бейнесінің шығармадағы белгілі бір оқиғадағы көрінісін анықтау",
+"10.2.4.1":"көркем шығармада көтерілген мәселелерге талдау жасау арқылы шығармашылық жұмыс (эссе, әңгіме) жазу",
+"10.3.1.1":"шығарманың тарихи және көркемдік құндылығын анықтап, бағалау",
+"10.3.2.1":"көркем шығармадағы көтерілген мәселелердің жаңашылдығына баға беру",
+"10.3.4.1":"ғылыми еңбектерді негізге ала отырып, шығармаға әдеби сын жазу"};
+
+/* ======= САБАҚТАР ======= */
+const L=[
+{id:"l1",n:"1–2",h:2,title:"М.Сәрсеке өмірі мен шығармашылығы. «Қаныш Сәтбаев» роман-эссесі",short:"Жазушы өмірі, роман-эссе жанры",goals:["10.1.2.1","10.1.1.1"],blocks:[
+{t:"quote",text:"Алыпты алып қана арқалай алады. Абайдай данышпанды Мұхтар Әуезов әлемге танытты, Сәтбаевтың ұлы тұлғасын Медеу Сәрсеке ұлықтады.",by:"Әзілхан Нұршайықов"},
+{t:"text",h:"Медеу Сәрсеке кім?",html:`<p><b>Медеу Сапаұлы Сәрсеке</b> (1936–2024) — жазушы, драматург, публицист, қазақ ғылыми фантастикасының негізін қалаушылардың бірі. 1936 жылы 2 қаңтарда Шығыс Қазақстан облысы, бұрынғы Абыралы ауданы Қайнар ауылында туған. Ауыл мектебін алтын медальмен бітіріп, 1958 жылы Алматыдағы Қазақ кен-металлургия институтын инженер-металлург мамандығы бойынша тәмамдаған.</p>
+<p>Жазушы өндірісте де, баспасөзде де еңбек етті: «Лениншіл жас» газеті, Семей цемент зауыты (ауысым шебері, диспетчер, бөлім бастығы), «Социалистік Қазақстан» газетінің меншікті тілшісі. 1965 жылдан біржола шығармашылыққа ауысып, Жазушылар одағының Семей облысаралық бөлімшесін ұзақ жылдар басқарды. Қазақ тілінде 43, орыс тілінде 20 кітабы жарық көрді.</p>
+<p>Ол — <b>деректі прозаның</b> шебері: шығармаларында көркем қиялдан гөрі нақты дерек, құжат, куәгер естелігі басым. Академик Қ.Сәтбаевтың өмір жолын жарты ғасырға жуық зерттеп, ол туралы бірнеше кітап жазды.</p>`},
+{t:"timeline",h:"Өмір жолы: хронология",items:[["1936","2 қаңтар — Қайнар ауылында дүниеге келді"],["1958","Кен-металлургия институтын бітірді; «Лениншіл жас» газетінде"],["1959–1964","Семей цемент зауытында инженер"],["1965","Біржола әдеби шығармашылыққа ауысты"],["1970","«Еңбектегі ерлігі үшін» медалі"],["1989","«Уақыт төрелігі» телеспектаклі (Қ.Сәтбаевтың 90 жылдығына)"],["2001","«Құрмет» ордені"],["2003","Мәскеуде «ЖЗЛ» сериясымен «Сатпаев» кітабы шықты"],["2024","Наурыз — дүниеден озды"]]},
+{t:"sort",h:"Шығармаларды жанрына қарай топта",note:"Әр шығарманың жанрын таңда да, «Тексеру» батырмасын бас.",buckets:["Ғылыми фантастика","Өндірістік роман","Драма","Деректі-ғұмырнамалық"],items:[["«Ғажайып сәуле»",0],["«Көрінбестің көлеңкесі»",0],["«Жетінші толқын»",0],["«Жаңғырық»",1],["«Көмбе»",1],["«Заңды неке»",2],["«Шыңғыс хикаясы»",2],["«Тендерге түскен келіншек»",2],["«Ебіней Бөкетов»",3],["«Қазақтың Қанышы»",3],["«Семей қасіреті»",3]]},
+{t:"text",h:"«Қаныш Сәтбаев» роман-эссесі: құрылымы",html:`<p>Академик Қ.Сәтбаевтың өмір жолын тыңғылықты зерттеген қаламгерден «Сәтбаев», «Қазақтың Қанышы», «Қаныш Сәтбаев», «Қаныш елі», «Дара дарын», «Феномен», «Құлыпталған ғұмырнама» т.б. шығармалар туды. Орыс тіліндегі «Планета Сатпаева», «Через тернии к Сатпаеву» кітаптары Қаныштың әлемін көптеген елге танытты.</p>
+<p>Роман-эссе үш бөлімнен тұрады:</p>
+<table class="stack"><thead><tr><th>Бөлім</th><th>Кезең</th><th>Негізгі арқау</th></tr></thead><tbody>
+<tr><td>«Баянаула аясында»</td><td>1899–1926</td><td>Балалық шақ, оқу жолы, Томск технология институты («Сібір шамшырағында» тарауы)</td></tr>
+<tr><td>«Ұлытау жотасында»</td><td>1926–1941</td><td>Жезқазған кенін ашу, 1932 жылғы ашаршылық, 1937 жылғы зобалаң</td></tr>
+<tr><td>«Алатау баурайында»</td><td>1941–1964</td><td>Соғыс жылдарындағы «Жезді дауы», Ғылым академиясы, ғалымның мұрасы</td></tr></tbody></table>`},
+{t:"cards",h:"Әдебиет теориясы",items:[["Роман","Күрделі сюжетті, кең көлемді эпикалық жанр: оқиғалар жүйесі, кейіпкерлер қатары мол, дәуір мен қоғамды бейнелейді."],["Эссе","Автордың бір мәселеге жеке көзқарасын еркін, сыршыл түрде білдіретін прозалық шығарма; батыл болжам, пікір, толғаныс тән."],["Роман-эссе","Роман мен эссенің белгілерін үйлестірген жанр: нақты тұлғаның өмір жолы көркем баяндалады, автордың өз толғанысы, бағасы қатар жүреді."],["Деректі проза","Шынайы оқиға мен құжатқа, естелікке, хатқа сүйенетін көркем шығарма."],["Коллизия","Қарама-қарсы мүдделер, күштер мен көзқарастардың қақтығысы."],["Тартыс (конфликт)","Кейіпкерлердің мақсаттары мен көзқарастарының қайшылығы; әлеуметтік және бейәлеуметтік түрі бар."]]},
+{t:"sort",h:"Венн диаграммасы: роман мен эссе",note:"Әр белгі қай жанрға тән? «Екеуіне ортақ» деп те белгілеуге болады.",buckets:["Роман","Эссе","Екеуіне ортақ"],items:[["Күрделі сюжет, көп оқиғалы желі",0],["Кейіпкерлер қатары кең",0],["Автордың жеке көзқарасы алдыңғы орында",1],["Еркін толғаныс, батыл болжам",1],["Ғылыми мақала мен очеркке жақын",1],["Прозалық шығарма",2],["Өмір шындығын бейнелейді",2],["Дәуір мен қоғамды кең суреттейді",0]]},
+{t:"qs",h:"Ойталқы",items:[["Неліктен бұл шығарма «роман-эссе» деп аталған?","Тұлғаның өмір жолы роман сияқты кең, оқиғалы баяндалады; сонымен қатар автор деректерді талдап, өз бағасын, толғанысын ашық айтады — бұл эссеге тән."],["Медеу Сәрсеке неліктен әдебиетте де, техникада да қызмет етті?","Ол — инженер-металлург. Өндірісті іштей білгені оның өндірістік романдары мен ғылыми фантастикасына, Сәтбаев туралы шығармаларына нақтылық берді."],["Егер жазушы кен-металлургия институтында оқымағанда, Сәтбаев туралы жаза алар ма еді?","Пікіріңді дәлелде: кәсіби білім геология, кен ісі терминдерін дәл қолдануға, ғалымның еңбегін бағалауға көмектесті."]]},
+{t:"quiz",h:"Өзіңді тексер",items:[{q:"М.Сәрсекенің мамандығы:",o:["Инженер-құрылысшы","Инженер-металлург","Геолог","Тарихшы"],a:1},{q:"Жазушының ғылыми-фантастикалық шығармасы:",o:["«Жаңғырық»","«Көмбе»","«Жетінші толқын»","«Заңды неке»"],a:2},{q:"М.Сәрсеке еңбек арнаған тарихшы:",o:["Е.Бекмаханов","Ә.Марғұлан","М.Қозыбаев","С.Асфендияров"],a:0},{q:"Ядролық сынақ қасіреті жайлы шығармасы:",o:["«Жарылыс»","«Семей қасіреті»","«Невада–Семей»","«От және атом»"],a:1},{q:"«Заңды неке» комедиясы Семей театрында шамамен неше рет қойылған?",o:["300","450","600","1000"],a:2}]},
+{t:"write",id:"pops",h:"Түйінде: ПОПС формуласы",prompt:"«Медеу Сәрсеке — қазақ халқының мақтанышы» тақырыбында ойыңды түйінде.",scaffold:["П — «Менің ойымша, ...»","О — «Мен оны былай түсінемін...»","П — «Мен оны мына деректермен, мысалдармен дәлелдей аламын...»","С — «Осыған байланысты мен мынадай қорытындыға келдім...»"]}
+]},
+
+{id:"l2",n:"3–4",h:2,title:"«Сібір шамшырағында»",short:"Томск, Шумилов емтиханы, студенттік тұрмыс",goals:["10.1.3.1","10.2.2.1"],blocks:[
+{t:"text",h:"Тарау мазмұны",html:`<p>Томск қаласы XIX ғасырда-ақ «Сібірдегі шамшырақ», кейде тіпті «Сібірдің Афинасы» атанған. Университеті 1880-жылдары, технология институты 1900 жылы ашылған. Автор институт ғимаратын, оқу корпустарын, кітапхананы, мұражайларды егжей-тегжейлі суреттейді: оқырман Қанышпен бірге «білім ордасына» алғаш кіргендей әсер алады.</p>
+<p><b>Емтихан көрінісі.</b> Губоно жолдамасы мен семинария аттестатын көрген соң, кен факультеті Қаныштан тек математикадан емтихан тапсыруды талап етеді. Профессор <b>В.И.Шумилов</b> үстіне күпі киген, елтірі тымағын қолтығына қысқан дала жігітіне алдымен сенімсіздікпен қарайды. Қаныш берілген есептерді оп-оңай шешеді, ал ең соңғы күрделі есептің шартындағы қатені тауып, «бұл теңдеу емес, теңсіздік» екенін дәлелдейді. Сыншыл профессор оның білімін мойындап, институтқа қабылдайды — дала баласы арманына жетеді.</p>
+<p><b>Студенттік тұрмыс.</b> Жатақхана тек жоғары курстарға беріледі; пәтер жалдай алмағандар институт вестибюлінде, аудиторияларда түнейді. Нан алу үшін сағаттап кезекте тұрады, асхана жұмыс істемеген кездер де болған. Академик И.И.Бок кейін: ашығып жүрсек те, ешкім оқуды тастамады, өйткені білімге құштарлық жұтаудан күшті еді, — деп еске алады. Осындай қиын шақта Қанышқа ұстазы, геолог <b>М.А.Усовтың</b> отбасы қамқор болып, жұбайы <b>Екатерина Филимоновна</b> «Сыйға — сый, сырға — бал» деп, үйінен бір бөлме береді.</p>
+<p class="tag cu">Хрестоматиядағы үзіндіні толық оқы.</p>`},
+{t:"cards",h:"Сөз қоржын",items:[["Күпі","Ішіне жабағы, жүн салып тігілген сырт киім"],["Елтірі тымақ","Туғаннан кейін 2–3 күнде сойылған қозы терісінен тігілген тымақ"],["Түземдік","Әлі онша дами қоймаған елдің тұрғыны (отаршыл көзқарастағы сөз)"],["Кәзекей","Жеңі жоқ, белден төмен түсіп тұратын желет сияқты киім"],["Ләпке","Ұсақ-түйек сауда жасайтын шағын дүкен"],["Жарау құрсақ","Ашқұрсақ, жүдеу күй кешу"],["Көнтерімді","Шыдамды, төзімді, әбден шыныққан"]]},
+{t:"match",h:"Кейіпкерлер жүйесі: кім кім?",pairs:[["Қаныш","басты кейіпкер, кен факультетінің студенті"],["В.И.Шумилов","математика профессоры, сыншыл емтихан алушы"],["М.А.Усов","ұстазы, геолог-профессор, қамқоршысы"],["Екатерина Филимоновна","Усовтың жұбайы, «бір бөлмеміз сенікі» деген"],["И.И.Бок","Томда бірге оқыған, кейін академик, естелік иесі"]]},
+{t:"table",id:"l2sys",h:"Кейіпкерлерді даралау кестесі",cols:["Кейіпкер","Портрет / мінез белгісі","Шығармадан дәлел (үзінді)","Басты / көмекші / эпизодтық"],rows:4},
+{t:"text",h:"Автор бейнесі қай жерде көрінеді?",html:`<p>Деректі шығармада автор — баяндаушы ғана емес, оқиғаға баға беруші. Мына белгілерге назар аудар:</p>
+<ul><li><b>Риторикалық сұрақ, леп:</b> ғимараттарды суреттеп келіп, автор «солардың жасы қандай?» деп таңданады.</li>
+<li><b>Авторлық түсініктеме:</b> студенттердің үй таппауын институт басшылары білсе де, «шәкірттердің шарасыз күйіне етене көз жұмды» деген сыңайда ойын білдіреді.</li>
+<li><b>Деректі дәлел:</b> И.И.Бок секілді куәгердің естелігін келтіріп, баяндауын нақтылайды.</li>
+<li><b>Әзіл, жылы ирония:</b> Шумиловтың «түземдік қырғыз» деген күдігі мен «Жарайсың!» деген ризашылығын қатар қойып, кейіпкердің жеңісін көрсетеді.</li></ul>`},
+{t:"qs",h:"Сұрақтарға жауап бер",items:[["Қаныш қай қалада, қай оқу орнында оқыды? Университет ғимаратын автор қалай сипаттайды?","Томск технология институтының кен факультеті; классикалық үлгідегі биік, кең корпустар, кітапхана, мұражай, зертханалар — «білім ордасы»."],["Қаныш профессор Шумиловтің сынағынан қалай өтті?","Есептерді тез шығарды, соңғы есептің шартындағы қатені тауып, оның теңсіздік екенін дәлелдеді."],["Студент Қаныш қандай қиындықтарға тап болды? Кімнің қамқорлығын көрді?","Баспана, тамақ тапшылығы, азамат соғысынан кейінгі күйзеліс; Усовтар отбасының қамқорлығы."],["«Сыйға — сый, сырға — бал» мақалын Екатерина Филимоновна неге айтты?","Қаныштың адалдығы мен ізеттілігіне қарымта ретінде, оны жатсынбай, отбасына жақын тартқанын білдіреді."]]},
+{t:"quiz",h:"Өзіңді тексер",items:[{q:"«Сібір Афинасы» атанған қала:",o:["Омбы","Томск","Семей","Новосібір"],a:1},{q:"Қаныштан қай пәннен емтихан алынды?",o:["Физика","Химия","Математика","Орыс тілі"],a:2},{q:"«Пәтер іздеп әуре болма, бір бөлмеміз сенікі» деген кім?",o:["Екатерина Филимоновна","Таисия Алексеевна","В.И.Шумилов","И.И.Бок"],a:0},{q:"Жазушының «күпілі далалық» деп отырғаны:",o:["Ғазиз Имантайұлы","Профессор Шумилов","Қаныш Сәтбаев","Әбдікәрім Жәмінұлы"],a:2}]},
+{t:"write",id:"l2char",h:"Дәптеріңе жаз",prompt:"Студент Қаныштың портреттік мінездемесін жаз (8–10 сөйлем). Кемінде екі үзінді келтір.",scaffold:["Сыртқы келбеті (киімі, жүріс-тұрысы)","Мінезі: қайсарлық, байсалдылық, білімге құштарлық","Басқа кейіпкерлердің оған көзқарасы","Автордың кейіпкерге қатынасы"]}
+]},
+
+{id:"l3",n:"5–6",h:2,title:"«Ұлытау жотасында». БЖБ №3",short:"Жезқазған, 1937 жылғы зобалаң",goals:["10.1.5.1","10.3.1.1"],blocks:[
+{t:"quote",text:"Қазақстан ғылымының жолы әуел бастан-ақ құтты болды; өйткені оның негізін бекемдеумен Сәтбаев айналысты.",by:"Шапық Шөкин (мағынасы)"},
+{t:"text",h:"Бөлім мазмұны",html:`<p>«Ұлытау жотасында» атты екінші бөлімге 1926–1941 жылдар аралығындағы оқиғалар арқау болған. Қаныш Имантайұлы <b>Жезқазған</b> кенінің ашылуы, толық іске қосылуы жолында күреседі. Ол кеннің гидротермалдық тегіне сенімді, мыс ерітінділері құйылған жарықшақтарды тауып, кеннің шексіз мол екенін дәлелдейді. Бұл — геологиядағы көрегендігі.</p>
+<p>Жаңа кен орнын ашуда шенеуніктердің кедергісіне, қаржы тапшылығына тап болады; Қарсақбай комбинатының директорлары жиі ауысып, тек жоспарды ғана ойлайды. Ғалымның тынымсыз еңбегін жұбайы <b>Т.А.Кошкинаға</b> жазған хаттары растайды.</p>
+<p>Бөлімде ел басына түскен нәубет те бар: 1932 жылғы ашаршылық, ата-анасынан айырылуы, <b>1937 жылғы зобалаң</b>. Сәтбай әулетінен үш азамат — Алаш қайраткері <b>Әбікей Зейнұлы</b>, ән-әуенге жақын, мәдениет үйінің үйірме жетекшісі <b>Әбдікәрім (Кәрім) Жәмінұлы</b> және Қаныштың ағасы <b>Ғазиз Имантайұлы</b> «халық жауы» атанып, жазықсыз атылады. Ғазиз ұсталғаннан кейінгі тінту көрінісін Шәмшиябану Қанышқызы «Сәулелі әулет» кітабында еске алады.</p>
+<p>НКВД-ның тізімінде төртінші кезекте Қаныштың өзі тұрған еді. Бірақ оның есімі одаққа мәлім, өндіріс басындағы ірі тұлғаны тұтқындау үшін жоғары рұқсат керек болды. Жергілікті орган оған «әлімжеттігін жасай алмаса да», жүріс-тұрысын аңдып, шектеуден тыйылмаған.</p>`},
+{t:"timeline",h:"Бөлімнің уақыт шежіресі",items:[["1926","Томскіні бітіріп, Қарсақбай–Жезқазғанға келді"],["1928","Жездідегі марганецті алғаш көрді (кейін еске алады)"],["1932","Ашаршылық; әке-шешесінен айырылды"],["1936","Жезді жағасында жаз бойы барлау: 7 ұңғыма, ондаған жыра"],["1937","Зобалаң: Сәтбай әулетінің үш азаматы атылды"],["1941","Соғыс басталды — үшінші бөлімге көшеміз"]]},
+{t:"cards",h:"Сөз қоржын / Тірек сөздер",items:[["Зобалаң","Ел басына түскен ауыр апат, нәубет (мұнда — 1937 жылғы репрессия)"],["Жазалаушылар","Бұл жерде: репрессия кезіндегі НКВД жазалаушылары"],["Мұрындық","Ауыспалы мағынада: себепкер, ұйытқы, ұйымдастырушы"],["Үрдіс","Бұл жерде: тез, жылдам, кенет, оқыс"],["Қыбын білетін","Орайын, жөнін, тілін білетін"],["Бейкүнә","Ешқандай кінәсі жоқ, жазықсыз"],["Ақпар түсіру","Біреу туралы жала жабып, мәлімет беру"]]},
+{t:"match",h:"Сәтбай әулетінің үш азаматы",pairs:[["Әбікей Зейнұлы","Алаш қозғалысының белсенді қайраткері, Омбы мен Қырғызстанда дәріс оқыған"],["Әбдікәрім Жәмінұлы","Ақмоладағы мәдениет үйінде үйірме жетекшісі, ән-әуенге құмар"],["Ғазиз Имантайұлы","Қаныштың ағасы, алты баланың әкесі, дәрігерге барған жерінде ұсталған"]]},
+{t:"match",h:"Ұлттық құндылықтар мен шығарма контексі",note:"Құндылықты оны айқын көрсететін эпизодпен сәйкестендір.",pairs:[["Білімге құштарлық","Ашығып жүрсе де студенттердің оқуды тастамауы"],["Туған жердің байлығын қорғау","Жезқазғанның мол кен екенін дәлелдеу үшін шенеуніктермен күрес"],["Әулет пен туыстық бірлік","Ғазиздің үйінде ағайын-туыстың, келіннің бірге тұруы"],["Ар-ождан, әділдік","Жазықсыз жазаланғандардың «бейкүнә жан» деп суреттелуі"],["Еңбекқорлық","Т.А.Кошкинаға жазған хаттардағы тынымсыз жұмыс"]]},
+{t:"qs",h:"Сұрақтар",items:[["Сәтбай әулетінен үш бірдей азаматтың «халық жауы» атанып, қуғын көруіне не себеп?","Алаш қозғалысына қатысы, «бай тұқымы» деген айып, жала жабу (ақпар түсіру) және сол кезеңдегі саяси репрессия саясаты."],["«Тар жол, тайғақ кешу» кітабында кездесетін кейіпкер кім?","Ақмоланың қалталы жуаны Мәтжан — Әбдікәрімнің қайын атасы."],["Ш.Қанышқызы естелік кітабын қалай атады? Онда нені есіне алды?","«Сәулелі әулет»; НКВД қызметкерлерінің үйді тінтіп, кітап пен бұйымдарды алып кеткенін."],["Қаныш Сәтбаевты «халық жауы» ретінде тұтқынға ала алмауын немен байланыстырасыңдар?","Есімі одаққа мәлім, өндіріс үшін аса қажет маман; тұтқындауға жоғары рұқсат керек болды."]]},
+{t:"bjb",h:"БЖБ №3",goals:["10.1.5.1","10.3.1.1"],tasks:["«Ұлытау жотасында» бөлімінен ұлттық құндылықты көрсететін екі эпизодты тауып, олардың бүгінгі қоғам үшін маңызын дәлелде.","Бөлімде суреттелген тарихи оқиғаларды (ашаршылық, 1937 жылғы репрессия) атап, олардың Қаныш тағдырына әсерін түсіндір.","Шығарманың тарихи құндылығын (деректер, құжаттар, естеліктер) және көркемдік құндылығын (портрет, диалог, көркемдегіш құралдар) бір-бір мысалмен бағала."],rubric:[["Ұлттық құндылықтардың маңыздылығын контекстермен үндестіреді","эпизодты дұрыс табады — 1; құндылықты атайды — 1; бүгінгі контекспен байланыстырады — 1","3"],["Тарихи оқиғаларды анықтайды","оқиғаларды атайды — 1; кейіпкер тағдырымен байланыстырады — 1","2"],["Тарихи және көркемдік құндылықты бағалайды","тарихи құндылыққа мысал — 1; көркемдік құндылыққа мысал — 1; өз бағасын дәлелдейді — 1","3"]]}
+]},
+
+{id:"l4",n:"7–8",h:2,title:"«Алатау баурайында»",short:"Соғыс жылдары, Жезді марганецы",goals:["10.1.2.1","10.2.2.1"],blocks:[
+{t:"quote",text:"Сәтбаевтың кен орындарының орналасу заңдылықтарын түбегейлі зерттеуі кен іздеушілерді қарадүрсін барлаудан тыйып, ғылыми болжаммен жасауға үйретті.",by:"Дмитрий Рундквист (мағынасы)"},
+{t:"text",h:"Бөлім мазмұны",html:`<p>Үшінші бөлімде 1941 жылдан өмірінің соңына дейінгі кезең қамтылған. Соғыстың алғашқы жылдарындағы <b>«Жезді дауы»</b>, кеншілердің жанкешті ерлігі бейнеленеді. Жазушы Мәскеу, Санкт-Петербург, Ташкент, Павлодар, Семей, Қарағанды, Жезқазған мұрағаттарындағы құжаттарды, академиктердің пікірлерін пайдаланған. Роман соңында ғалымның есімін мәңгілік сақтау жолындағы шаралар айтылады: әлемдік жұлдыздар картасында <b>2402 санды «Сәтбаев ғаламшары»</b> бар.</p>
+<p><b>Жезді эпизоды.</b> Соғыс басталарда Ұлытауда жеті-сегіз жыл істеген тәжірибелі геолог <b>И.Н.Богданчиков</b> Кривой Рогта іссапарда жүрген. Қаныш Имантайұлы оны Кіштаудағы кен іздеу партиясынан шақырып, «маусымның 26-күні Жосалы бекетінде кездесейік» деп желдехат жібереді. Екі геолог Қарсақбай комбинатында кездеседі. Қаныш картаны жайып, Үлкен Жезді мен Бала Жезді қосылатын аңғарды, Нарсай бұлағын нұсқайды. Богданчиков өзі барлап жүрген Найзатасты күтсе, Сәтбаев: іздейтініңіз темір емес, <b>марганец</b>, — дейді. Соғыс кезінде марганец — стратегиялық шикізат. Ол бұл кенді 1928 жылы көргенін, 1936 жылы жаз бойы барлау жүргізілгенін айтып, жұмысты қар түскенге дейін аяқтау керегін ескертеді. Богданчиков тапсырманы абыроймен орындауға уәде береді.</p>`},
+{t:"cards",h:"Сөз қоржын / Тірек сөздер",items:[["Сақа","Ауыспалы мағынада: жасамыс, көпті көрген, тәжірибелі"],["Жөнең","Нашар, жұпыны"],["Жүлгелер","Кішірек сай, жыра, өзек, жылға"],["Тарау","Шағын, кішкентай, тар (аңғар)"],["Марка","Бұл жерде: көрнекті, таңдаулы, мақтаулы"],["Күбіжіктеу","Қысылып-қымтырылу, имену"],["Желдехат","Жедел жеткізілетін хат, телеграмма"],["Марганец","Болат балқытуға қажет металл; соғыс кезінде стратегиялық шикізат"]]},
+{t:"match",h:"Диалог: сөз кімдікі?",pairs:[["«Іздейтініңіз темір емес, марганец!»","Қаныш Сәтбаев"],["«Сізді әрі алыс, әрі мәнді іссапарға жіберейін деп отырмын»","Қаныш Сәтбаев"],["«Күні-түні Жезді жағасында түнеуге дайынмын»","И.Н.Богданчиков"],["«Түсінікті, Қаныш Имантайұлы. Тырысып көрейін»","И.Н.Богданчиков"]]},
+{t:"text",h:"Автор бейнесі: Жезді эпизодында",html:`<p>Бұл эпизодта автор көбіне <b>диалог</b> арқылы кейіпкерлерді сөйлетіп, өзі көлеңкеде қалады. Бірақ оның ойы мына тұстардан көрінеді: Богданчиковтің соғыс хабарын естігендегі сезімін ішкі монолог арқылы береді; Қаныштың мінезін «қабағын шытып», «тыз етпе қылығын тежеп отыратын» деген портреттік детальдармен ашады; соғыс жылдарындағы шикізаттың мәнін түсіндіретін авторлық шегініс жасайды.</p>`},
+{t:"qs",h:"Сұрақтар",items:[["Қаныш Сәтбаев неліктен Иосиф Николаевичке сенім артты?","Ұлытауда ұзақ істеген, жергілікті жерді білетін тәжірибелі, адал геолог болғандықтан."],["Екінші дүниежүзілік соғыс кен өндіру ісіне қалай әсер етті?","Майдан мен зауыттарға қажет шикізатты (марганец, мыс) қысқа мерзімде табу, өндіру талап етілді."],["Қазақ жерінен шикізаттың қандай түрлері өндірілді?","Мыс, марганец, темір, көмір, полиметалл т.б."],["«Алатау баурайында» тақырыбына шолу жаса.","Соғыс жылдары, Жезді марганецы, ғылымды ұйымдастыру, ғалымның мұрасы."]]},
+{t:"quiz",h:"Өзіңді тексер",items:[{q:"Сәтбаев Богданчиковпен қай бекетте кездесуді ұсынды?",o:["Жосалы","Қарағанды","Жезқазған","Қызылорда"],a:0},{q:"Сәтбаев Богданчиковке қандай тапсырма берді?",o:["Темір кенін табу","Көмірдің құнарлы кенін табу","Кеңтасты анықтау","Марганецті табу"],a:3},{q:"Сәтбаев Жездінің марганецін алғаш қай жылы көрген?",o:["1926","1928","1936","1941"],a:1},{q:"«Сәтбаев» ғаламшарының реттік нөмірі:",o:["1899","2402","1964","2042"],a:1}]},
+{t:"write",id:"l4dlg",h:"Шығармашылық тапсырма",prompt:"Жезді жағасында жұмыс аяқталған күнгі Богданчиков пен Сәтбаевтың кездесуін диалог түрінде жалғастыр (10–12 реплика). Кейіпкерлердің сөйлеу мәнерін сақта.",scaffold:["Кездесу орны мен уақытын сипатта","Нәтиже туралы хабар","Сәтбаевтың бағасы мен жаңа міндет"]}
+]},
+
+{id:"l5",n:"9",h:1,title:"«Алатау баурайында»: композициялық ерекшеліктер",short:"Сюжет сатылары, композиция",goals:["10.2.1.1"],blocks:[
+{t:"text",h:"Еске сал",html:`<p><b>Композиция</b> — шығарманың құрылысы: бөлімдер мен тараулардың орналасуы, оқиғаның даму сатылары және көркемдік элементтер (эпиграф, портрет, пейзаж, диалог, авторлық шегініс, деректі құжат). Роман-эссе <b>хронологиялық</b> жүйемен құрылған: үш бөлім ғалым өмірінің үш кезеңіне сай, әр бөлім эпиграфпен ашылып, деректер мен естеліктермен толығады.</p>`},
+{t:"order",h:"Жезді эпизодының сюжет сатылары",note:"Сатыларды дұрыс ретпен орналастыр (жоғарыдан төменге).",items:["Басталуы: соғыс басталарда Богданчиков Кривой Рогта жүреді","Дамуы: Сәтбаевтың желдехаты — Жосалы бекетінде кездесу","Шиеленісуі: Қарсақбайда карта жайылады; Найзатас емес, Нарсай аңғары","Шарықтау шегі: «Іздейтініңіз темір емес — марганец!»; қар түскенге дейін бітіру талабы","Шешімі: Богданчиков уәде береді, Сәтбаев онымен құшақтасып қоштасады"]},
+{t:"order",h:"Роман-эссенің жалпы құрылымы",note:"Бөлімдерді хронологиялық ретпен қой.",items:["«Баянаула аясында» — балалық шақ, Томск","«Ұлытау жотасында» — Жезқазған, 1937 жыл","«Алатау баурайында» — соғыс жылдары, Ғылым академиясы","Ғалымның есімін мәңгілік сақтау — 2402 «Сәтбаев» ғаламшары"]},
+{t:"match",h:"Композициялық элементтер: мысал тап",pairs:[["Эпиграф","Әр бөлімнің басындағы Шөкин, Рундквист сөздері"],["Портрет","«Қабағын шытып», «тыз етпе қылығын тежеп отыратын»"],["Пейзаж","Үлкен Жезді мен Бала Жезді қосылатын кең аңғар"],["Диалог","Сәтбаев пен Богданчиковтің Қарсақбайдағы әңгімесі"],["Деректі құжат","Т.А.Кошкинаға жазылған хаттар, мұрағат деректері"],["Авторлық шегініс","Соғыс кезіндегі марганецтің мәні туралы түсіндірме"]]},
+{t:"write",id:"l5plan",h:"Күрделі жоспар құр",prompt:"Шығарманың барлық бөлімін қамтитын күрделі жоспар құр (кемінде 3 негізгі тармақ, әрқайсысында 2–3 тармақша).",scaffold:["I. Баянаула аясында: 1) ... 2) ... 3) ...","II. Ұлытау жотасында: 1) ... 2) ...","III. Алатау баурайында: 1) ... 2) ..."]},
+{t:"quiz",h:"Өзіңді тексер",items:[{q:"«1936 жылдан бері бұл араға ат ізін салған емес» — астын сызылған тіркес қай құралға тән?",o:["Теңеу","Эпитет","Тұрақты тіркес","Синекдоха"],a:2},{q:"Роман-эсседегі бөлімдердің орналасу жүйесі:",o:["Ретроспективті","Хронологиялық","Шеңберлі","Параллель"],a:1},{q:"Оқиғаның ең шиеленіскен, шешуші сәті:",o:["Басталуы","Дамуы","Шарықтау шегі","Шешімі"],a:2}]}
+]},
+
+{id:"l6",n:"10–11",h:2,title:"«Қаныш Сәтбаев» романын қорытындылау. БЖБ №4",short:"Қорытынды тапсырмалар, БЖБ №4",goals:["10.2.1.1","10.3.1.1"],blocks:[
+{t:"table",id:"l6facts",h:"Қ.Сәтбаев туралы маңызды деректер",cols:["Қ.Сәтбаев туралы маңызды деректер","Ғылымға қосқан үлесі"],rows:5},
+{t:"cards",h:"Білгенге маржан",items:[["Ғабдул-Ғани","Нәрестеге берілген есім; анасы «Ғаниым, Ғанышым» деп еркелеткен, мектепте журналға «Қаныш» болып жазылған"],["«Алгебра»","1924 жылы балаларға арнап араб қарпінде жазған оқулығы"],["«Ер Едіге»","1927 жылы Мәскеуде бастырған жыр нұсқасы; ол үшін 1950 жылы қуғын көрген"],["А.В.Затаевич","Қазақ әндерін жинаушыға Баянауыл әндерін айтып, тарихын баяндап берген"],["1946","Қазақ КСР Ғылым академиясының тұңғыш президенті"],["Монета","Туғанына 100 жыл толуына орай 20 теңгелік естелік монета шығарылды"]]},
+{t:"write",id:"l6cluster",h:"Кластер: Қаныштың бойындағы ұлттық мінез",prompt:"Хрестоматиядан Қаныштың мінезін ашатын үзінділерді тап. «Қаныш» сөзінің айналасына кемінде 5 қасиет жазып, әрқайсысына үзінді келтір.",scaffold:["Қасиет — үзінді — бет","Мысалы: қайсарлық — Жезқазған үшін шенеуніктермен күресі"]},
+{t:"qs",h:"Шығарманы талдау",items:[["Шығарма қай жанрда жазылған? Бұл жанрға тән ерекшеліктерді ата.","Роман-эссе: нақты тұлға, деректі негіз, хронологиялық баяндау, авторлық толғаныс."],["Идеяны ашудағы басқа кейіпкерлердің рөлі қандай?","Шумилов, Усовтар, Богданчиков, әулет мүшелері — Қаныштың білімін, адамгершілігін, тағдырының ауырлығын айқындайды."],["Қаныштың өмірлік ұстанымы мен қағидаларын анықта.","Білімді еңбекпен, өмірмен шыңдау; ел байлығын ел игілігіне жарату; адалдық."],["Шығармадағы тарихи оқиғалар Сәтбаевтың өміріне қалай әсер етті?","Азамат соғысы, ашаршылық, репрессия, Ұлы Отан соғысы — оның тағдырын сынаған, бірақ мақсатынан тайдырмаған."]]},
+{t:"bjb",h:"БЖБ №4",goals:["10.2.1.1","10.3.1.1"],tasks:["Роман-эссенің композициялық ерекшеліктерін (бөлімдер, эпиграфтар, деректі құжаттар, диалогтар) талда.","«Қаныш Сәтбаев» шығармасының тарихи құндылығын нақты деректер арқылы дәлелде.","Шығарманың көркемдік құндылығын көркемдегіш құралдарға (теңеу, эпитет, тұрақты тіркес) сүйеніп бағала."],rubric:[["Композициялық ерекшеліктерді талдайды","бөлімдер жүйесін анықтайды — 1; кемінде екі композициялық элементтің қызметін ашады — 2","3"],["Тарихи құндылықты анықтайды","кемінде екі тарихи дерек келтіреді — 1; олардың мәнін түсіндіреді — 1","2"],["Көркемдік құндылықты бағалайды","көркемдегіш құралды табады — 1; қызметін ашады — 1; өз бағасын береді — 1","3"]]},
+{t:"five",h:"Кері байланыс: «Бес саусақ»"}
+]},
+
+{id:"l7",n:"12",h:1,title:"Қаныш Сәтбаев ашқан кен орындарының картасын жасау",short:"Интерактивті карта",goals:["10.1.3.1","10.2.2.1"],blocks:[
+{t:"text",h:"Тапсырма",html:`<p>Картадағы белгілерді басып, әр нүктенің Сәтбаевқа қатысын оқы. Содан соң төмендегі сәйкестендіру мен кестені орында. Карта — шартты сызба, нақты масштабта емес.</p>`},
+{t:"map"},
+{t:"match",h:"Кен орны — қандай байлық?",pairs:[["Жезқазған","Мыс"],["Жезді","Марганец"],["Қарағанды","Көмір"],["Мұғалжар (Хромтау)","Хромит"],["Текелі","Полиметалл (қорғасын, мырыш)"]]},
+{t:"table",id:"l7geo",h:"Баянауылдың физикалық-географиялық сипаттамасы",cols:["Географиялық жағдайы","Климаты","Жер бедері мен гидрографиясы"],rows:2},
+{t:"write",id:"l7case",h:"Жағдаяттық тапсырма",prompt:"Мектепте жас ғалымдар үйірмесі бар. Жетекші қазба байлықтарға қатысты зерттеу жұмысын тапсырды. Қай тақырыпты зерттеу нысаны етіп алар едің? Неге? Жұмыс жоспарын жаз.",scaffold:["Тақырып","Мақсаты мен өзектілігі","Зерттеу әдістері (дереккөз, карта, сұхбат)","Күтілетін нәтиже"]}
+]},
+
+{id:"l8",n:"13",h:1,title:"ІІ бөлім бойынша бақылау жұмысы",short:"Тест + жазбаша жауап",goals:["10.3.2.1"],blocks:[
+{t:"quiz",h:"Тест",items:[
+{q:"Жазушының «күпілі далалық» дегені кім?",o:["Әбдікәрім Жәмінұлы","Қаныш Сәтбаев","Профессор Шумилов","Ғазиз Имантайұлы"],a:1},
+{q:"«Пәтер іздеп әуре болма, бір бөлмеміз оқу бітіргенше сенікі» деген кімнің сөзі?",o:["Екатерина","И.Н.Богданчиков","Василий Иванович","Әбікей Зейнұлы"],a:0},
+{q:"«Сібір Афинасы» атанған қала:",o:["Баянауыл","Томск","Жезқазған","Омбы"],a:1},
+{q:"«Бұл да бай тұқымы, дәурені өткен ескі заманды көксейді...» деп теріс үгіт айтады-мыс... Кімге қатысты айтылған?",o:["Сәтбай қажыға","Қаныш Сәтбаевқа","Әбдікәрім Жәмінұлына","Ғазиз Имантайұлына"],a:3},
+{q:"Шығармадағы Сәтбаевтар әулетіне қатысты тарихи оқиға:",o:["Азамат соғысы","Саяси репрессия","Ашаршылық","Екінші дүниежүзілік соғыс"],a:1},
+{q:"Қаныш Сәтбаев Иосиф Николаевичке қандай тапсырма берді?",o:["Темір кенін табу","Көмірдің құнарлы кенін табу","Кеңтасты анықтау","Марганецті табу"],a:3},
+{q:"«Сөйткен «баспаналары» жылы болса жөн-ау» — қай баспана туралы сөз болып тұр?",o:["Студенттер жатақханасы","Университет аудиториялары","Усовтың үйі","Жалға тұратын пәтерлер"],a:1},
+{q:"Шәмшиябану Қанышқызының еңбегі:",o:["«Қаныш елі»","«Құлыпталған ғұмырнама»","«Тар жол, тайғақ кешу»","«Сәулелі әулет»"],a:3},
+{q:"Оқиғаның дамуын көрсет:",o:["Жезқазғандағы темір кенін іздестіру","Қаныштың Томск институтының студенті атануы","Отыз жетінші жылдың зобалаңы","Университетке берілген жолдама"],a:1},
+{q:"«1936 жылдан бері бұл араға ат ізін салған емес» — астын сызылған сөз қай құралға тән?",o:["Теңеу","Тұрақты тіркес","Эпитет","Синекдоха"],a:1}]},
+{t:"qs",h:"Жазбаша жауап беріңдер",items:[["«Жазалау диірменінің тас доңғалағына салып, ұнтаққа айналдырып жатқандарға шараң қанша?!» Берілген сөйлемнен астарлы ойды анықта.","Репрессия машинасының қаталдығы; оған қарсы тұру мүмкін еместігі; метафора."],["Қаныш профессор Шумиловтің емтиханынан қалай өтті? Шумиловтің Қанышқа берген бағасы қандай?","Есептерді шешіп, қатені тапты; профессор «Жарайсың!» деп мақтап, «біздің храмда оқисың» деп қабылдады."],["«Ашығып жүрсек те ешкім оқуды тастамады, өйткені білімге құштарлық жұтаудан күшті еді» деген естелікті қалай түсінесің? Бүгінмен салыстыр.","Өз пікіріңді дәлелде."],["НКВД-ның Қаныш Сәтбаевты құрығына іле алмауының себебі неде?","Тарихи тұрғыда қарастыр."],["Жазушының басты кейіпкерге берген портреттік мінездемесін талда. Студент Қаныш пен қайраткер Қанышқа ортақ қасиеттер қандай?","Қайсарлық, байсалдылық, білімге құштарлық, ұлтжандылық."],["Көтерілген мәселелердің жаңашылдығына баға бер: шығарма бүгінгі оқырманға қандай жаңа ой ұсынады?","Ғылым мен ұлт тағдырының байланысы; тарихи шындықты ашық айту; тұлғаның еңбегін деректі түрде бағалау."]]}
+]},
+
+{id:"l9",n:"14",h:1,title:"Тоқсандық жиынтық бағалау (ТЖБ)",short:"ТЖБ-ға дайындық",goals:["10.1.2.1","10.2.1.1","10.3.1.1","10.3.2.1"],blocks:[
+{t:"text",h:"Дайындық жадынамасы",html:`<ul><li>Жанр: роман-эссе — роман мен эссенің белгілері.</li><li>Құрылым: үш бөлім, хронологиялық жүйе, эпиграфтар.</li><li>Кейіпкерлер: Қаныш, Шумилов, Усовтар, И.И.Бок, Ғазиз, Әбікей, Әбдікәрім, Богданчиков, Т.А.Кошкина.</li><li>Тарихи контекст: азамат соғысы, ашаршылық, 1937 жыл, Ұлы Отан соғысы.</li><li>Құндылық: тарихи (деректер) және көркемдік (портрет, диалог, көркемдегіш құралдар).</li></ul>`},
+{t:"quiz",h:"Тест-дайындық",items:[
+{q:"М.Сәрсекенің қазақ әдебиетінде дамытпаған саласы:",o:["Пьеса жазу","Роман-эссе","Өлең жазу","Ғылыми фантастика"],a:2},
+{q:"«Жаңғырық романында адамдық, адалдық үшін күрес бар» деген кімнің сөзі?",o:["М.Әуезов","С.Қирабаев","М.Қаратаев","Ә.Марғұлан"],a:1},
+{q:"Қ.Сәтбаев неше жасында 15–16 жастағы жасөспірімдер оқитын болыстық мектепке барды?",o:["9","10","12","14"],a:2},
+{q:"Сәтбаев қазақ әндерін жинауға кімге көмектесті?",o:["А.В.Затаевичке","Е.Г.Брусиловскийге","А.Қ.Жұбановқа","Л.А.Хамидиге"],a:0},
+{q:"Қ.Сәтбаев геологиядан өзге қай оқулықты жазды?",o:["География","Геометрия","Алгебра","Тарих"],a:2},
+{q:"«Ұлытау жотасында» бөлімі қай жылдарды қамтиды?",o:["1899–1926","1926–1941","1941–1964","1917–1937"],a:1},
+{q:"Қаныштың ұстазы, отбасымен қамқор болған геолог:",o:["В.И.Шумилов","М.А.Усов","И.Н.Богданчиков","Д.Рундквист"],a:1},
+{q:"Роман-эссе неше бөлімнен тұрады?",o:["Екі","Үш","Төрт","Бес"],a:1}]},
+{t:"write",id:"tjb_essay",h:"Эссе: екі тақырыптың бірін таңда",prompt:"1) Уинстон Черчилль Сәтбаевқа «Қазақтардың бәрі сіздей алып па?» деп сұрағанда, ғалым: «Мен қазақтардың ішіндегі ең кішкентайымын, халқым менен де биік», — деген екен. «Ғылым бойындағы рухани биіктік» тақырыбында эссе жаз.\n2) «Қазақстандағы ғылым дұрыс жолмен өркендеуі үшін, Ғылым академиясында халқының, өз Отанының мүдделеріне берілген адамдар қызмет етуі керек» деген Сәтбаев сөзін басшылыққа алып, «Еліміздегі ғылым саласының жай-күйі» тақырыбында мақала жаз.",scaffold:["Кіріспе: тақырыптың өзектілігі, тезис","Негізгі бөлім: 2–3 дәлел, шығармадан үзінді","Қорытынды: өз ұстанымың"]},
+{t:"rubric",h:"Эссені бағалау критерийлері",rows:[["Тақырыпты ашуы, тезисі айқын","2"],["Шығармадан орынды үзінді келтіруі","2"],["Дәлелдері мен мысалдары","2"],["Құрылымы (кіріспе, негізгі бөлім, қорытынды)","1"],["Тіл сауаттылығы, стилі","1"]]}
+]},
+
+{id:"l10",n:"15",h:2,title:"«Сәтбаев планетасы»: әдеби сын жазу",short:"Ғылыми еңбектерге сүйеніп әдеби сын",goals:["10.3.4.1","10.1.4.1","10.2.4.1"],blocks:[
+{t:"text",h:"Жұлдыздар картасындағы есім",html:`<p>Аспанда Марс пен Юпитер арасындағы астероидтар белдеуінде <b>2402 «Сәтбаев»</b> (Satpaev) кіші планетасы айналады. Оны 1979 жылы 31 шілдеде Қырым астрофизикалық обсерваториясында астроном Н.С.Черных ашқан. Диаметрі шамамен 7 шақырым, Күнді 3,3 жылда бір айналып шығады.</p>
+<p>М.Сәрсеке роман соңында осы деректі ғалымның «екінші өмірінің» белгісі ретінде келтіреді: Сәтбаевтың есімі қалаларда, университетте, ескерткіштерде, монетада ғана емес, ғарышта да мәңгі сақталды. Орыс тіліндегі кітабын жазушы «Планета Сатпаева» деп атауы да тегін емес.</p>`},
+{t:"cards",h:"Ғалымдар мен қаламгерлер пікірі (сынға дәлел)",items:[["Ә.Нұршайықов","Сәтбаевтың ұлы тұлғасын әлемге Медеу Сәрсеке ұлықтады деп, жазушы еңбегін Әуезовтің Абайды танытуымен қатар қояды."],["Н.Назарбаев","«ЖЗЛ» сериясымен шыққан Сәрсекенің Сәтбаев пен Бөкетов туралы кітаптарын сүйсіне оқығанын айтқан."],["Ш.Шөкин","Қазақстан ғылымының іргетасын қалаған Сәтбаев екенін атап өтеді."],["Д.Рундквист","Сәтбаев кен іздеуді ғылыми болжамға негіздеді деп бағалайды."],["С.Қирабаев","Сәрсекенің «Жаңғырық» романы туралы: оның негізінде адамдық, адалдық үшін күрес бар."]]},
+{t:"text",h:"Әдеби сын қалай жазылады?",html:`<ol><li><b>Кіріспе.</b> Шығарма, автор, жанр туралы қысқа мәлімет; сенің негізгі тезисің.</li><li><b>Мазмұн мен идея.</b> Шығарма не туралы, қандай мәселе көтереді?</li><li><b>Көркемдік ерекшелік.</b> Композиция, кейіпкер, тіл, деректі негіз.</li><li><b>Ғылыми пікірлермен салыстыру.</b> Кемінде екі ғалымның/сыншының ойына сілтеме жаса, келіс не дау айт.</li><li><b>Жетістігі мен кемшілігі.</b> Объективті баға.</li><li><b>Қорытынды.</b> Шығарманың бүгінгі оқырман үшін құндылығы.</li></ol>`},
+{t:"write",id:"l10crit",h:"Әдеби сын жаз",prompt:"Қаныш Сәтбаев туралы ғылыми еңбектерді негізге ала отырып, «Қаныш Сәтбаев» роман-эссесіне әдеби сын жаз (250–350 сөз). Тақырып ұсынысы: «Қазақтың Қанышы әдеби шығармада».",scaffold:["Тезис: ...","Ғалым пікірі №1 және сенің көзқарасың","Ғалым пікірі №2 және сенің көзқарасың","Шығармадан үзінді (кемінде 2)","Қорытынды бағаң"]},
+{t:"rubric",h:"Әдеби сынды бағалау",rows:[["Ғылыми еңбектерге/пікірлерге сүйенеді (кемінде 2)","2"],["Шығарманың идеясы мен көркемдігін талдайды","2"],["Үзінділерді орынды қолданады","1"],["Өз бағасын дәлелдейді","2"],["Сын жанрының құрылымын сақтайды","1"]]}
+]}
+];
+
+/* ======= КАРТА ДЕРЕКТЕРІ ======= */
+const KZ=[[46.7,48.2],[47.0,49.9],[48.8,50.6],[50.8,51.6],[52.5,51.5],[55.0,50.8],[57.0,51.0],[58.5,51.0],[59.9,50.6],[61.4,50.8],[61.5,51.4],[60.9,52.5],[61.2,53.9],[63.5,54.5],[65.5,54.8],[68.0,55.3],[70.8,55.3],[73.0,54.0],[74.0,53.5],[76.5,54.3],[78.0,53.0],[80.0,51.0],[81.5,50.8],[83.5,51.0],[85.0,50.0],[86.6,49.8],[87.3,49.1],[85.5,48.0],[85.6,47.1],[83.0,47.2],[82.3,45.5],[80.0,45.0],[79.8,44.2],[80.3,43.0],[79.0,42.8],[76.0,43.0],[74.2,43.2],[73.5,42.5],[71.0,42.3],[70.0,41.3],[68.5,40.6],[68.0,41.0],[66.6,41.2],[66.0,42.9],[64.0,43.6],[61.0,44.4],[58.5,45.6],[56.0,45.0],[56.0,41.3],[54.2,42.3],[52.8,42.2],[52.7,42.8],[51.3,43.2],[51.0,44.5],[50.3,44.6],[51.5,45.3],[53.0,45.3],[53.0,46.5],[51.5,47.0],[49.2,46.4],[48.6,46.6],[47.5,47.8]];
+const PTS=[
+{n:"Баянауыл",x:75.7,y:50.8,k:"home",d:"Қаныш Сәтбаевтың туған жері (1899). Бала күнінен тау тастарын жинап, табиғатқа құмар болып өскен өлке."},
+{n:"Семей",x:80.25,y:50.4,k:"city",d:"Қаныш мұғалімдер семинариясында оқыған қала; әдебиетке құмарлығы осында арта түскен."},
+{n:"Жезқазған",x:67.7,y:47.8,k:"ore",d:"Мыс. Сәтбаев кеннің гидротермалдық тегін, мол қорын дәлелдеп, тұңғыш рет Жезқазғанның металлогениялық картасын жасады. Мардымсыз саналған өңірдің ірі мысты аудан екенін дәлелдеді."},
+{n:"Жезді",x:67.05,y:48.05,k:"ore",d:"Марганец. Сәтбаев 1928 жылы көрген, 1936 жылы барлатқан кен. Соғыс жылдарында И.Н.Богданчиковке тапсырма беріп, стратегиялық шикізатты қысқа мерзімде игеруге ұйытқы болды."},
+{n:"Қарсақбай",x:66.6,y:47.6,k:"city",d:"Мыс балқыту комбинаты. Сәтбаев осы комбинаттың геологиялық бөлімінде істеп, Жезқазған үшін шенеуніктермен күрескен."},
+{n:"Ұлытау",x:67.0,y:48.65,k:"hist",d:"Сәтбаев кен барлай жүріп, Ұлытау атырабындағы жартас суреттерін, Алашахан, Жошы, Домбауыл кесенелерін жол дәптеріне түсірген."},
+{n:"Қарағанды",x:73.1,y:49.8,k:"ore",d:"Көмір. Сарыарқаның металлогендік және болжам карталары Сәтбаевтың аса құнды еңбектерінің қатарында."},
+{n:"Мұғалжар (Хромтау)",x:58.45,y:50.25,k:"ore",d:"Хромит. Сәтбаевтың металлогениялық болжам әдісі кейін Мұғалжар өңірінде де қолданылды."},
+{n:"Текелі",x:78.8,y:44.85,k:"ore",d:"Полиметалл (қорғасын, мырыш). Жезқазғанда сыналған әдістеме Текелі кенін зерттеуде де пайдаланылды."},
+{n:"Алматы",x:76.9,y:43.25,k:"city",d:"Сәтбаев 1946 жылы Қазақ КСР Ғылым академиясының тұңғыш президенті болды. Қ.И.Сәтбаев атындағы техникалық университет осында."}];
+const KC={home:"#b85a26",ore:"#0b6b86",city:"#5b6669",hist:"#8a5a3a"};
+
+/* ======= РЕНДЕР ======= */
+const main=document.getElementById('main'),rail=document.getElementById('rail');
+const done=()=>{try{return JSON.parse(st.get(DKEY)||"[]")}catch(e){return[]}};
+const setDone=a=>st.set(DKEY,JSON.stringify(a));
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let uid=0;
+
+function drawRail(cur){
+  const d=done(),pct=Math.round(d.length/L.length*100);
+  rail.innerHTML=`<div class="ph"><b>Бөлім: «Қазақтың Қанышы»</b><small>14 сағат · ${d.length}/${L.length} сабақ өтілді</small><div class="prog"><i style="width:${pct}%"></i></div></div>`+
+  L.map(l=>`<a href="#${l.id}" class="${cur===l.id?'on':''} ${d.includes(l.id)?'done':''}"><span class="n">${l.n}</span><span class="t">${esc(l.title)}<small>${l.h} сағат</small></span></a>`).join('');
+}
+function goalsHTML(g){return `<ul class="goals">${g.map(c=>`<li><b>${c}</b><span>${G[c]}</span></li>`).join('')}</ul>`}
+
+const R={
+quote:b=>`<blockquote>${esc(b.text)}<footer>— ${esc(b.by)}</footer></blockquote>`,
+text:b=>`<div class="card"><h3>${esc(b.h)}</h3>${b.html}</div>`,
+timeline:b=>`<div class="card"><h3>${esc(b.h)}</h3><ul class="tl">${b.items.map(i=>`<li><b>${i[0]}</b><span>${esc(i[1])}</span></li>`).join('')}</ul></div>`,
+cards:b=>`<div class="card"><h3>${esc(b.h)} <span class="tag">басып аудар</span></h3><div class="flip">${b.items.map(i=>`<button class="fc" type="button" aria-label="${esc(i[0])}"><div class="in"><div class="f">${esc(i[0])}</div><div class="b">${esc(i[1])}</div></div></button>`).join('')}</div></div>`,
+qs:b=>`<div class="card"><h3>${esc(b.h)}</h3>${b.items.map(i=>`<details><summary>${esc(i[0])}</summary><div class="hint"><b>Бағыт:</b> ${esc(i[1])}</div></details>`).join('')}</div>`,
+quiz:b=>{const id='z'+(uid++);return `<div class="card quiz" data-id="${id}"><h3>${esc(b.h)} <span class="tag cu">${b.items.length} сұрақ</span></h3>${b.items.map((q,i)=>`<div class="q" data-a="${q.a}"><p>${i+1}. ${esc(q.q)}</p><div class="opts">${q.o.map((o,j)=>`<label class="opt"><input type="radio" name="${id}_${i}" value="${j}"><span>${String.fromCharCode(1040+j)}) ${esc(o)}</span></label>`).join('')}</div></div>`).join('')}<div class="acts"><button class="btn chkq" type="button">Тексеру</button><button class="btn ghost rst" type="button">Қайта бастау</button></div><div class="res" aria-live="polite"></div></div>`},
+match:b=>{const opts=shuffle(b.pairs.map(p=>p[1]));return `<div class="card match"><h3>${esc(b.h)}</h3>${b.note?`<p>${esc(b.note)}</p>`:''}${b.pairs.map(p=>`<div class="row" data-a="${esc(p[1])}"><b>${esc(p[0])}</b><select aria-label="${esc(p[0])}"><option value="">— таңда —</option>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`).join('')}<div class="acts"><button class="btn chkm" type="button">Тексеру</button></div><div class="res" aria-live="polite"></div></div>`},
+sort:b=>`<div class="card match"><h3>${esc(b.h)}</h3>${b.note?`<p>${esc(b.note)}</p>`:''}${shuffle(b.items).map(p=>`<div class="row" data-a="${esc(b.buckets[p[1]])}"><b>${esc(p[0])}</b><select aria-label="${esc(p[0])}"><option value="">— таңда —</option>${b.buckets.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`).join('')}<div class="acts"><button class="btn chkm" type="button">Тексеру</button></div><div class="res" aria-live="polite"></div></div>`,
+order:b=>`<div class="card order" data-k="${esc(JSON.stringify(b.items))}"><h3>${esc(b.h)}</h3>${b.note?`<p>${esc(b.note)}</p>`:''}<ol class="ord">${shuffle(b.items).map(t=>`<li data-t="${esc(t)}"><span>${esc(t)}</span><span class="mv"><button type="button" class="up" aria-label="Жоғары">▲</button><button type="button" class="dn" aria-label="Төмен">▼</button></span></li>`).join('')}</ol><div class="acts"><button class="btn chko" type="button">Тексеру</button></div><div class="res" aria-live="polite"></div></div>`,
+write:b=>`<div class="card write"><h3>${esc(b.h)} <span class="tag cu">жазба</span></h3><p style="white-space:pre-line">${esc(b.prompt)}</p>${b.scaffold?`<ul class="scaf">${b.scaffold.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}<textarea data-k="${b.id}" aria-label="${esc(b.h)}" placeholder="Осында жаз... (жазбаң осы құрылғыда сақталады)">${esc(st.get(NKEY+b.id)||'')}</textarea><div class="acts"><button class="btn sm cp" type="button">Көшіру</button><small class="cnt"></small></div></div>`,
+table:b=>{let s='';try{s=JSON.parse(st.get(NKEY+b.id)||'{}')}catch(e){s={}}return `<div class="card"><h3>${esc(b.h)} <span class="tag">толтыр</span></h3><div class="scroll"><table class="tbl" data-k="${b.id}"><thead><tr>${b.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${Array.from({length:b.rows},(_,r)=>`<tr>${b.cols.map((c,ci)=>`<td><input aria-label="${esc(c)}" data-c="${r}_${ci}" value="${esc(s[r+'_'+ci]||'')}"></td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`},
+bjb:b=>`<div class="card"><h3>${esc(b.h)} <span class="tag cu">жиынтық бағалау</span></h3><p><b>Оқу мақсаттары:</b></p>${goalsHTML(b.goals)}<p style="margin-top:14px"><b>Тапсырмалар:</b></p><ol>${b.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ol><div class="scroll"><table class="stack"><thead><tr><th>Бағалау критерийі</th><th>Дескриптор</th><th>Балл</th></tr></thead><tbody>${b.rubric.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${r[2]}</td></tr>`).join('')}<tr><td><b>Барлығы</b></td><td></td><td><b>${b.rubric.reduce((s,r)=>s+ +r[2],0)}</b></td></tr></tbody></table></div></div>`,
+rubric:b=>`<div class="card"><h3>${esc(b.h)}</h3><table><thead><tr><th>Критерий</th><th>Балл</th></tr></thead><tbody>${b.rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td></tr>`).join('')}<tr><td><b>Барлығы</b></td><td><b>${b.rows.reduce((s,r)=>s+ +r[1],0)}</b></td></tr></tbody></table></div>`,
+five:b=>{const f=[["Бас бармақ — басты мәселе","Тақырып бойынша ең құнды мәселе қандай болды?"],["Балан үйрек — бірлесу","Мен топта, жұпта қалай жұмыс жасадым?"],["Ортан терек — ойлану","Мен қандай білім мен тәжірибе алдым?"],["Шылдыр шүмек — шынайылық","Маған шығарма ұнады ма? Неліктен?"],["Кішкентай бөбек — көңіл күй","Осы тақырыпты оқу барысында өзімді қалай сезіндім?"]];return `<div class="card"><h3>${esc(b.h)}</h3>${f.map((x,i)=>`<label class="field"><span><b>${x[0]}.</b> ${x[1]}</span><input data-k="five_${i}" value="${esc(st.get(NKEY+'five_'+i)||'')}" class="fv"></label>`).join('')}</div>`},
+map:()=>`<div class="card"><h3>Кен орындарының картасы <span class="tag">белгіні бас</span></h3><div class="fig" id="mapfig"><svg id="mapsvg" role="img" aria-label="Қазақстан картасы, Сәтбаевқа қатысты нүктелер"></svg></div><div class="legend"><span><i style="background:${KC.ore}"></i>Кен орны</span><span><i style="background:${KC.home}"></i>Туған жері</span><span><i style="background:${KC.city}"></i>Қала, кәсіпорын</span><span><i style="background:${KC.hist}"></i>Тарихи өлке</span></div><div class="mapinfo" id="mapinfo" aria-live="polite">Белгіні таңда: оның атауы мен Сәтбаевқа қатысы осында шығады.</div><div class="acts" id="mapbtns">${PTS.map((p,i)=>`<button type="button" class="btn ghost sm mb" data-i="${i}">${esc(p.n)}</button>`).join('')}</div></div>`
+};
+
+function drawMap(){
+  const s=document.getElementById('mapsvg');if(!s)return;
+  const W=s.clientWidth||800,H=s.clientHeight||420,x0=45.5,x1=88.5,y0=40,y1=56;
+  const sc=Math.min(W/(x1-x0),H/((y1-y0)*1.45));const ox=(W-(x1-x0)*sc)/2,oy=(H-(y1-y0)*1.45*sc)/2;
+  const P=(x,y)=>[ox+(x-x0)*sc,oy+(y1-y)*1.45*sc];
+  const poly=KZ.map(p=>P(...p).map(v=>v.toFixed(1)).join(',')).join(' ');
+  const small=W<520;
+  s.innerHTML=`<polygon points="${poly}" fill="var(--sand)" stroke="var(--cu)" stroke-width="2" stroke-linejoin="round"/>`+
+  `<text x="${P(47.6,44.0)[0]}" y="${P(47.6,44.0)[1]}" fill="var(--sky)" font-size="${small?10:13}" font-style="italic">Каспий</text>`+
+  PTS.map((p,i)=>{const [cx,cy]=P(p.x,p.y);const r=small?6:8;const o=({"Қарсақбай":[-12,16,"end"],"Жезді":[-12,-4,"end"],"Ұлытау":[0,-14,"middle"]})[p.n]||[11,4,"start"];const lx=cx+o[0],ly=cy+o[1],anc=o[2];
+  return `<g class="pin" data-i="${i}" tabindex="0" role="button" aria-label="${esc(p.n)}"><circle cx="${cx}" cy="${cy}" r="${r+6}" fill="${KC[p.k]}" opacity=".18"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="${KC[p.k]}" stroke="#fff" stroke-width="2"/>${small?'':`<text x="${lx}" y="${ly}" font-size="12.5" font-weight="600" fill="var(--ink)" text-anchor="${anc}" paint-order="stroke" stroke="var(--sand)" stroke-width="3">${esc(p.n)}</text>`}</g>`}).join('');
+}
+function showPt(i){const p=PTS[i];const m=document.getElementById('mapinfo');if(m)m.innerHTML=`<b>${esc(p.n)}</b><br>${esc(p.d)}`;document.querySelectorAll('.pin circle:nth-child(2)').forEach((c,j)=>c.setAttribute('r',j==i?11:(innerWidth<520?6:8)))}
+let mapRO=null;
+
+function lessonView(l){
+  const i=L.indexOf(l),d=done();
+  main.innerHTML=`<div class="tag cu">${l.n}-сабақ · ${l.h} сағат</div><h1 style="margin-top:10px">${esc(l.title)}</h1>
+  <div class="card"><h3>Оқу мақсаттары</h3>${goalsHTML(l.goals)}</div>`+
+  l.blocks.map(b=>R[b.t](b)).join('')+
+  `<div class="card"><div class="donebar"><button class="btn ${d.includes(l.id)?'ghost':'cu'}" id="mk" type="button">${d.includes(l.id)?'✓ Сабақ өтілді':'Сабақты аяқтадым'}</button><small style="color:var(--mute)">Белгі мен жазбаларың осы құрылғыда сақталады.</small></div></div>
+  <div class="pager">${i>0?`<a class="btn ghost" href="#${L[i-1].id}">← ${esc(L[i-1].n)}-сабақ</a>`:'<span></span>'}${i<L.length-1?`<a class="btn" href="#${L[i+1].id}">${esc(L[i+1].n)}-сабақ →</a>`:`<a class="btn" href="#trainer">Тест-тренажер →</a>`}</div>`;
+  document.getElementById('mk').onclick=()=>{let a=done();a=a.includes(l.id)?a.filter(x=>x!==l.id):a.concat(l.id);setDone(a);lessonView(l);drawRail(l.id)};
+  if(document.getElementById('mapsvg')){if(mapRO)mapRO.disconnect();mapRO=new ResizeObserver(drawMap);mapRO.observe(document.getElementById('mapsvg'))}
+}
+function homeView(){
+  const d=done();
+  main.innerHTML=`<section class="hero"><svg aria-hidden="true"><use href="#scene"/></svg><div class="cap"><span class="tag cu" style="background:#fff">ІІ бөлім · 14 сағат</span><h1 style="margin-top:12px">Қазақтың Қанышы</h1><p>Медеу Сәрсекенің «Қаныш Сәтбаев» роман-эссесі: теория, мәтінмен жұмыс, интерактивті тапсырмалар, БЖБ мен ТЖБ-ға дайындық.</p></div></section>
+  <blockquote>Еңбек етпесең, жиған білімің кәдеге жарамай жатқан минерал секілді. Оның ішін аршып, асыл кенін жарқырату үшін еңбек керек, қол мен ой қимылы қажет.<footer>— Қаныш Сәтбаев</footer></blockquote>
+  <h2>Сабақтар</h2><div class="grid">${L.map(l=>`<a class="lcard ${d.includes(l.id)?'done':''}" href="#${l.id}"><span class="n">${l.n}-сабақ · ${l.h} сағ.</span><h3>${esc(l.title)}</h3><p>${esc(l.short)}</p></a>`).join('')}</div>
+  <h2 style="margin-top:32px">Күнтізбелік-тақырыптық жоспар</h2>
+  <div class="card scroll"><table class="stack"><thead><tr><th>№</th><th>Тақырып</th><th>Оқу мақсаттары</th><th>Сағат</th></tr></thead><tbody>${L.map(l=>`<tr><td>${l.n}</td><td><a href="#${l.id}">${esc(l.title)}</a></td><td>${l.goals.join('; ')}</td><td>${l.h}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function glossaryView(){
+  const all=[];const seen=new Set();L.forEach(l=>l.blocks.forEach(b=>{if(b.t==='cards')b.items.forEach(i=>{if(!seen.has(i[0])){seen.add(i[0]);all.push([i[0],i[1],l.n])}})}));
+  all.sort((a,b)=>a[0].localeCompare(b[0],'kk'));
+  main.innerHTML=`<h1>Сөздік</h1><p>Бөлімдегі барлық термин мен «Сөз қоржын» сөздері бір жерде. Іздеу жолағына сөз жаз.</p><label class="field"><span>Іздеу</span><input id="gs" placeholder="мысалы: марганец"></label><div class="card scroll"><table class="stack" id="gt"><thead><tr><th>Сөз / термин</th><th>Мағынасы</th><th>Сабақ</th></tr></thead><tbody>${all.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table></div>`;
+  document.getElementById('gs').oninput=e=>{const v=e.target.value.toLowerCase();document.querySelectorAll('#gt tbody tr').forEach(tr=>tr.style.display=tr.textContent.toLowerCase().includes(v)?'':'none')};
+}
+function trainerView(){
+  const bank=[];L.forEach(l=>l.blocks.forEach(b=>{if(b.t==='quiz')b.items.forEach(q=>{if(!bank.some(x=>x.q===q.q))bank.push(q)})}));
+  const pick=shuffle(bank).slice(0,10);
+  main.innerHTML=`<h1>Тест-тренажер</h1><p>Бүкіл бөлім бойынша сұрақ қорынан (${bank.length} сұрақ) кездейсоқ 10 сұрақ. Әр жолы жаңа жиынтық.</p>`+R.quiz({h:"Кездейсоқ 10 сұрақ",items:pick})+`<div class="acts"><button class="btn cu" id="again" type="button">Жаңа 10 сұрақ</button></div>`;
+  document.getElementById('again').onclick=trainerView;
+}
+function teacherView(){
+  main.innerHTML=`<h1>Мұғалімге</h1>
+  <div class="card"><h3>Бөлімнің оқу мақсаттары</h3>${goalsHTML(Object.keys(G))}</div>
+  <div class="card"><h3>Сайтты қалай қолдануға болады</h3><ul><li>Әр сабақ: оқу мақсаттары → мәтінмен жұмыс → сөздік карточкалар → интерактивті тапсырма → ойталқы → жазба жұмыс.</li><li>Тест, сәйкестендіру, рет-тәртіп тапсырмалары бірден тексеріледі; ойталқы сұрақтарында «Бағыт» жасырын тұр.</li><li>Оқушы жазбалары мен кестелері тек өз құрылғысында сақталады. Жұмысты тапсыру үшін «Көшіру» батырмасымен WhatsApp, Kundelik немесе Google Classroom-ға жіберуге болады.</li><li>БЖБ №3 (5–6-сабақ), БЖБ №4 (10–11-сабақ) тапсырмалары мен балл кестелері сабақ ішінде берілген.</li></ul></div>
+  <div class="card"><h3>Дереккөздер</h3><ul><li>Г.Орда, С.Дәрібаев, А.Сатылова. Қазақ әдебиеті. 10-сынып, ЖМБ. — Алматы: Мектеп, 2019 (40–57-беттер).</li><li>Р.Зайкенова, Л.Нұрланова. Қазақ әдебиеті. 10-сынып, ЖМБ. — Нұр-Сұлтан: Арман-ПВ, 2019 (41–54-беттер).</li><li>А.Ақтанова т.б. Қазақ әдебиеті. 10-сынып, ЖМБ. — Алматы: Атамұра, 2019 (хрестоматия).</li><li>С.Қасқабасов т.б. Қазақ әдебиеті. 10-сынып, ЖМБ. — Алматы: Жазушы, 2019.</li></ul></div>`;
+}
+
+function route(){
+  const h=(location.hash||'#home').slice(1);
+  document.querySelectorAll('#topnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+  if(mapRO){mapRO.disconnect();mapRO=null}
+  const l=L.find(x=>x.id===h);
+  if(l)lessonView(l);else if(h==='glossary')glossaryView();else if(h==='trainer')trainerView();else if(h==='teacher')teacherView();else homeView();
+  drawRail(l?l.id:null);window.scrollTo(0,0);
+}
+
+/* ======= ОҚИҒАЛАР ======= */
+document.addEventListener('click',e=>{
+  const t=e.target;
+  const fc=t.closest('.fc');if(fc){fc.classList.toggle('on');return}
+  if(t.closest('.chkq')){const c=t.closest('.quiz');let ok=0,n=0;c.querySelectorAll('.q').forEach(q=>{n++;const a=+q.dataset.a;q.querySelectorAll('.opt').forEach((o,j)=>{o.classList.remove('ok','no');const r=o.querySelector('input');if(j===a)o.classList.add('ok');else if(r.checked)o.classList.add('no')});const s=q.querySelector('input:checked');if(s&&+s.value===a)ok++});c.querySelector('.res').textContent=`Нәтиже: ${ok} / ${n}`+(ok===n?' — керемет!':ok>=n*0.7?' — жақсы!':' — мәтінге қайта үңіліп көр.');return}
+  if(t.closest('.rst')){const c=t.closest('.quiz');c.querySelectorAll('input').forEach(i=>i.checked=false);c.querySelectorAll('.opt').forEach(o=>o.classList.remove('ok','no'));c.querySelector('.res').textContent='';return}
+  if(t.closest('.chkm')){const c=t.closest('.match');let ok=0,n=0;c.querySelectorAll('.row').forEach(r=>{n++;const v=r.querySelector('select').value;const good=v===r.dataset.a;r.classList.toggle('ok',good);r.classList.toggle('no',!good);if(good)ok++});c.querySelector('.res').textContent=`Дұрыс: ${ok} / ${n}`;return}
+  if(t.closest('.up')||t.closest('.dn')){const li=t.closest('li'),up=!!t.closest('.up');if(up&&li.previousElementSibling)li.parentNode.insertBefore(li,li.previousElementSibling);else if(!up&&li.nextElementSibling)li.parentNode.insertBefore(li.nextElementSibling,li);li.parentNode.querySelectorAll('li').forEach(x=>x.classList.remove('ok','no'));t.focus();return}
+  if(t.closest('.chko')){const c=t.closest('.order');const k=JSON.parse(c.dataset.k);let ok=0;c.querySelectorAll('.ord li').forEach((li,i)=>{const g=li.dataset.t===k[i];li.classList.toggle('ok',g);li.classList.toggle('no',!g);if(g)ok++});c.querySelector('.res').textContent=ok===k.length?'Дұрыс реттелді!':`Орнында тұрғаны: ${ok} / ${k.length}`;return}
+  if(t.closest('.cp')){const ta=t.closest('.write').querySelector('textarea');const b=t.closest('.cp');try{navigator.clipboard.writeText(ta.value).then(()=>{b.textContent='Көшірілді ✓'},()=>{ta.select();b.textContent='Мәтін белгіленді — Ctrl+C'})}catch(_){ta.select();b.textContent='Мәтін белгіленді — Ctrl+C'}return}
+  const pin=t.closest('.pin')||t.closest('.mb');if(pin){showPt(+pin.dataset.i);return}
+  if(t.id==='logout'){e.preventDefault();st.del(KEY);location.hash='';location.reload()}
+});
+document.addEventListener('keydown',e=>{const p=e.target.closest&&e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showPt(+p.dataset.i)}});
+document.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.matches('textarea[data-k]')){st.set(NKEY+t.dataset.k,t.value);const c=t.closest('.write').querySelector('.cnt');c.textContent=(t.value.trim()?t.value.trim().split(/\s+/).length:0)+' сөз · сақталды'}
+  if(t.matches('.tbl input')){const tb=t.closest('table');const o={};tb.querySelectorAll('input').forEach(i=>{if(i.value)o[i.dataset.c]=i.value});st.set(NKEY+tb.dataset.k,JSON.stringify(o))}
+  if(t.matches('.fv'))st.set(NKEY+t.dataset.k,t.value);
+});
+
+/* ======= КІРУ ======= */
+function enter(){document.getElementById('login').style.display='none';document.getElementById('app').style.display='block';route();addEventListener('hashchange',route)}
+document.getElementById('lf').addEventListener('submit',async e=>{
+  e.preventDefault();const u=document.getElementById('lu').value.trim().toLowerCase(),p=document.getElementById('lp').value.trim(),er=document.getElementById('le');
+  let h='';try{h=await sha(SALT+u+':'+p)}catch(_){er.textContent='Браузер қауіпсіз байланысты (https) қолдамайды.';return}
+  if(AUTH.includes(h)){const tok=h.slice(0,16);if(document.getElementById('lr').checked)st.set(KEY,tok);else st.sset(KEY,tok);er.textContent='';enter()}
+  else er.textContent='Логин немесе құпиясөз қате. Қайта тексеріңіз.';
+});
+const tok=st.get(KEY);if(tok&&AUTH.some(h=>h.startsWith(tok)))enter();
+}
+</script>
+</body>
+</html>
